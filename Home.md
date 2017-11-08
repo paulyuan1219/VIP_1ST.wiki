@@ -10,3 +10,5 @@ Welcome to the VIP_1ST wiki!
 * score(q,d)使用tf-idf
 
 商品相关（静态分)
+
+赵明敬的page很有用 [Zhao's paper](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=341448034]
