@@ -11,6 +11,6 @@ Welcome to the VIP_1ST wiki!
 
 商品相关（静态分)
 
-*赵明敬*的个性化搜索的工作很有用 [Zhao's paper](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=341448034] 看完了 [Zhao's homepage](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=341447983)
+_赵明敬_的个性化搜索的工作很有用 [Zhao's paper](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=341448034] 看完了 [Zhao's homepage](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=341447983)
 
 
