@@ -12,7 +12,11 @@ Up to now, I have summarized all previous discussion as follows:
 * Ying给我share的表
   * [table 1](http://meta.vip.vip.com/m/vipdw.dw_log_app_activityinfo_ds1)
   * 所有表的前缀是: meta.vip.vip.com/m/ 后面跟表的名字
+  * http://wiki.corp.vipshop.com/display/usdivision/Block+7+%3A+Deep+Learning+Workstations
 * 我给徐然写的要求初稿: 
   * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=357925813
 * 徐然给我看的一个wiki
   * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=342886068
+  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=313429433 from samhand
+* Li Ping在微信群里发给我的关于搜索算法的wiki
+  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985
