@@ -42,6 +42,7 @@ Up to now, I have summarized all previous discussion as follows:
 >      阿迪—>阿迪达斯   但是  阿迪达斯 !=阿迪
     6. 分词重构 把ik变成nlp
     7. 分词表
+
     8. [ik 分词](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=174868716)
         * 品牌词优化，对中文品牌词不再分词
         * 英文不分词
