@@ -6,3 +6,5 @@ Up to now, I have summarized all previous discussion as follows:
 * 走通至少两个query："一叶子" and "朗琴手表"
 * ranking is by Zhang Wei and Ma Geng. 我们要做的差异化
 * 第一期搜索可能需要的数据，hive_bad.search_log_word_goods_info vipst_mobile.st_mob_app_search_goods
+* 万雨用的query表 
+
