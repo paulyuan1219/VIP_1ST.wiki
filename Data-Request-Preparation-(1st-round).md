@@ -40,7 +40,13 @@ Up to now, I have summarized all previous discussion as follows:
 > 现在qp、分词在使用同义词都是双向同义词，例如   阿迪|阿迪达斯，在进行同义词使用的时候互为同义词，阿迪的同义词是阿迪达斯，阿迪达斯的同义词是阿迪，这样对solr查询带来了不好的效果。
 >      搜索 阿迪–>阿迪 OR 阿迪达斯，这个没问题，搜索 阿迪达斯–> 阿迪  OR 阿迪达斯 ，这样就会出问题，有一些阿迪丽娜的品牌就会被搜出，新的设计中避免出现这种问题，使用单双向的方案
 >      阿迪—>阿迪达斯   但是  阿迪达斯 !=阿迪
-
+    6. 分词重构 把ik变成nlp
+    7. 分词表
+    8. [ik 分词](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=174868716)
+        * 品牌词优化，对中文品牌词不再分词
+        * 英文不分词
+> 问题：ik在分词的时候，如果词库里面存在英文，例如nike ，如果对anike进行最小分词，结果会出现anike,nike两个词，就是因为ik词典最小分词，会全匹配到所有的词
+>目标：英文不分词  anike只切分出anike
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
 
 
