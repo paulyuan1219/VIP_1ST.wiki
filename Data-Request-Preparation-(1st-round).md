@@ -11,3 +11,8 @@ Up to now, I have summarized all previous discussion as follows:
   * 商品指标表: vipst_mobile.st_mob_app_search_goods
 * Ying给我share的表
   * [table 1](http://meta.vip.vip.com/m/vipdw.dw_log_app_activityinfo_ds1)
+  * 所有表的前缀是: meta.vip.vip.com/m/ 后面跟表的名字
+* 我给徐然写的要求初稿: 
+  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=357925813
+* 徐然给我看的一个wiki
+  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=342886068
