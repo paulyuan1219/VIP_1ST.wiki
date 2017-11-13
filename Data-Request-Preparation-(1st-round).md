@@ -14,10 +14,10 @@ Up to now, I have summarized all previous discussion as follows:
   * 所有表的前缀是: meta.vip.vip.com/m/ 后面跟表的名字
   * [vip深度学习平台信息](http://wiki.corp.vipshop.com/display/usdivision/Block+7+%3A+Deep+Learning+Workstations)
 * 我给徐然写的要求初稿: 
-  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=357925813
+  * [搜索算法前期调研](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=357925813)
 * 徐然给我看的一个wiki
-  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=342886068
-  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=313429433 from samhand
+  * [LR模型V1版训练总结](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=342886068)
+  * [搜索重构运维review](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=313429433) from samhand
 * Li Ping在微信群里发给我的关于搜索算法的wiki
   * [Search3.0 排序以及算法相关](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985)（有些细节不明白）
     * 词语相关打分(query score)是以下四种之和：
