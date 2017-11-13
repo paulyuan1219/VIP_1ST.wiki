@@ -21,6 +21,11 @@ Up to now, I have summarized all previous discussion as follows:
 * Li Ping在微信群里发给我的关于搜索算法的wiki
   * [Search3.0 排序以及算法相关](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985)
     * 词语相关打分(query score)是以下四种之和：
-      * 文本相关tfidf
-      * 权重是用户query词在一个商品的索引中不同属性的优先级，目前在solr中是合成一个字段来表示。
-        * 优先级：search key, 品牌， 三级展示分类，商品名（先分词，再反转顺序），商品属性。每一个优先级有一个预设的权重, y=a/(b*x+c)
+      1. 文本相关tfidf
+      2. 权重是用户query词在一个商品的索引中不同属性的优先级，目前在solr中是合成一个字段来表示。
+        * 优先级：search key, 品牌， 三级展示分类，商品名（先分词，再反转顺序），商品属性。每一个优先级有一个预设的权重
+        * y=a/(b*x+c)
+      3. 用户查询词如果是二个或者多个词语，那么这二个词语或者多个词语在索引字段里之间的位置距离分
+      4. 用户Query词分词后，每个词语所属的录入分类的优先级，如果是多个词语，得分是之和。
+
+
