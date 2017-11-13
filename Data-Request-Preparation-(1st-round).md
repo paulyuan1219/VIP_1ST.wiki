@@ -49,6 +49,7 @@ Up to now, I have summarized all previous discussion as follows:
 目标：英文不分词  anike只切分出anike
 
 * search-query-planner 相关
+  * [入口](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
   * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
   * [search query plan 部署文档](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123824788)
