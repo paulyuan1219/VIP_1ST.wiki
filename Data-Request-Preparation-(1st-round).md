@@ -47,6 +47,13 @@ Up to now, I have summarized all previous discussion as follows:
         * 英文不分词
 问题：ik在分词的时候，如果词库里面存在英文，例如nike ，如果对anike进行最小分词，结果会出现anike,nike两个词，就是因为ik词典最小分词，会全匹配到所有的词
 目标：英文不分词  anike只切分出anike
+
+* search-query-planner 相关
+  * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
+  * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
+  * [search query plan 部署文档](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123824788)
+  * [search query plan 设计说明书](search-query-plan-搜索项目概要设计说明书)
+  * search-query-plan 作为搜索的功能模块，提供运营词匹配，分词，同义词匹配，纠错词匹配等功能
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
 
 
