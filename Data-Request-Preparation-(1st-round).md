@@ -3,6 +3,6 @@
 Up to now, I have summarized all previous discussion as follows:
 * 看看有没有其他流量大的入口 我们抓过来做，然后一步一步网上做
 * 先做简单的，再慢慢复杂化
-* 走通至少两个query：一叶子 and 朗琴手表
+* 走通至少两个query："一叶子" and "朗琴手表"
 * ranking is by Zhang Wei and Ma Geng. 我们要做的差异化
 * 第一期搜索可能需要的数据，hive_bad.search_log_word_goods_info vipst_mobile.st_mob_app_search_goods
