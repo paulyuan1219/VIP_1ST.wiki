@@ -9,4 +9,5 @@ Up to now, I have summarized all previous discussion as follows:
 * 万雨用的query表
   * 搜索商品曝光点击信息表: hive_bad.search_log_word_goods_info
   * 商品指标表: vipst_mobile.st_mob_app_search_goods
-
+* Ying给我share的表
+  * [table 1](http://meta.vip.vip.com/m/vipdw.dw_log_app_activityinfo_ds1)
