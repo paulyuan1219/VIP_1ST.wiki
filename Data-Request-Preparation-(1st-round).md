@@ -23,4 +23,4 @@ Up to now, I have summarized all previous discussion as follows:
     * 词语相关打分(query score)是以下四种之和：
       * 文本相关tfidf
       * 权重是用户query词在一个商品的索引中不同属性的优先级，目前在solr中是合成一个字段来表示。
-        * 基本优先顺序如下：search key, 品牌， 三级展示分类，商品名（先分词，再反转顺序），商品属性。每一个优先级有一个预设的权重
+        * 优先级：search key, 品牌， 三级展示分类，商品名（先分词，再反转顺序），商品属性。每一个优先级有一个预设的权重, y=a/(b*x+c)
