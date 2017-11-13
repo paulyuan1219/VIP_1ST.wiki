@@ -31,7 +31,16 @@ Up to now, I have summarized all previous discussion as follows:
       1. 商品本身质量分，这些项的分类都归一在0~1之间，然后每项都有权重，且这个权重是可以后台设置，目前都为1，权重的设置和我们的搜索目标相关，后期可以通过目标来学习设置权重。商品分都在ETL中进行离线运算的，算好后写入solr的商品静态分字段。
     * Rerank 
       1. 取top-3000, 采用优化NDCG，listwise-lambdamart
-  * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
+  * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner) 这是一个入口，底下有20+子网页
+    1. 分词规则：去掉了英文分词，去掉长尾词，最小切词，6gram, 同时去掉了一部分三个字的分词（这些分词有备份）
+    2. 用index来生成一个品牌字典，然后对query中每个基本词，判断是不是一个品牌，是的话返回结果
+    3. ansj 新分词
+    4. 图片识别检测
+    5. 同义词双向变单向设计，根据一张表，但没说表怎么来的。 
+> 现在qp、分词在使用同义词都是双向同义词，例如   阿迪|阿迪达斯，在进行同义词使用的时候互为同义词，阿迪的同义词是阿迪达斯，阿迪达斯的同义词是阿迪，这样对solr查询带来了不好的效果。
+>      搜索 阿迪–>阿迪 OR 阿迪达斯，这个没问题，搜索 阿迪达斯–> 阿迪  OR 阿迪达斯 ，这样就会出问题，有一些阿迪丽娜的品牌就会被搜出，新的设计中避免出现这种问题，使用单双向的方案
+>      阿迪—>阿迪达斯   但是  阿迪达斯 !=阿迪
+
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
 
 
