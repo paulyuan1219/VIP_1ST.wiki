@@ -31,5 +31,7 @@ Up to now, I have summarized all previous discussion as follows:
       1. 商品本身质量分，这些项的分类都归一在0~1之间，然后每项都有权重，且这个权重是可以后台设置，目前都为1，权重的设置和我们的搜索目标相关，后期可以通过目标来学习设置权重。商品分都在ETL中进行离线运算的，算好后写入solr的商品静态分字段。
     * Rerank 
       1. 取top-3000, 采用优化NDCG，listwise-lambdamart
+  * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
+  * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
 
 
