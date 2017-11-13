@@ -19,4 +19,4 @@ Up to now, I have summarized all previous discussion as follows:
   * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=342886068
   * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=313429433 from samhand
 * Li Ping在微信群里发给我的关于搜索算法的wiki
-  * http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985
+  * [Search3.0 排序以及算法相关](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985)
