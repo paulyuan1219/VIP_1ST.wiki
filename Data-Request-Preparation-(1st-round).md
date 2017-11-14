@@ -62,5 +62,11 @@ Up to now, I have summarized all previous discussion as follows:
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
   * [术语定义](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123822472)，比如什么是 运营词，同义词，纠错词，品牌词识别，产品词识别
   * [query类别意图识别](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=287113392)
-
+  * [qp处理逻辑图 好好看看 比较详细](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=126159668)
+  * [qp 2017下半年功能](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=295410040)
+  * [Search and Rerank](http://wiki.corp.vipshop.com/display/usdivision/search+reRank)
+  * [搜索先有的问题和解决方案 很多跟分词相关](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=217780898)
+  * [一些有问题的query 有意思](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=251299663)
+  * [刘书斌的old doc 下面有好几个](http://wiki.corp.vipshop.com/display/usdivision/old++doc)
+  * [万雨的query相关改进汇总](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=35730759)
 
