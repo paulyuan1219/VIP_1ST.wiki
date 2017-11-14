@@ -1,3 +1,19 @@
+### 11/14/2017
+看一些关于淘宝京东的资料
+* [关于淘宝搜索引擎的那些隐藏算法](https://zhuanlan.zhihu.com/p/22017465)
+``* 关键词不能堆砌，如：牛仔裤xxx牛仔裤xxx牛仔裤;``
+``* 不能用敏感词，如：高仿、媲美等;``
+``* 不能有特殊符号，如：!@#&*等等，我们只能用空格和/;``
+``* 按顺序排列优先展示``
+``* 分词/空格顺序不会受影响``
+``* 搜索之空格``
+``* 当你找到两个带空格的长尾词``
+``* 如：大码 女装和时尚 连衣裙，组合成大码时尚连衣裙女装，当消费者搜索1-2个词时你的就会出现。``
+``* 如：大码 夏 连衣裙和时尚 新款连衣裙，组合成大码时尚夏新款连衣裙，当消费者搜索1-2个词时你的就会出现。``
+``* 如何组合``
+``* 根据上面搜索的空格原理及优先展示的规则，标题有30个字原则，要去满30个字，那么淘宝搜索字字都是黄金啊!``
+* suibian
+
 ### 11/13/2017
 
 Up to now, I have summarized all previous discussion as follows:
@@ -69,4 +85,3 @@ Up to now, I have summarized all previous discussion as follows:
   * [一些有问题的query 有意思](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=251299663)
   * [刘书斌的old doc 下面有好几个](http://wiki.corp.vipshop.com/display/usdivision/old++doc)
   * [万雨的query相关改进汇总](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=35730759)
-
