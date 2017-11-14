@@ -53,6 +53,8 @@ Up to now, I have summarized all previous discussion as follows:
   * [入口](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
   * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
+      * query=“综艺人” 返回           {"result":{"returnType":100,"words":[{"score":0,"word":"综"},{"score":2,"word":"艺人"}]},"status":200}
+
   * [search query plan 部署文档](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123824788)
   * [search query plan 设计说明书](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123822472)
   * search-query-plan 作为搜索的功能模块，提供运营词匹配，分词，同义词匹配，纠错词匹配等功能
