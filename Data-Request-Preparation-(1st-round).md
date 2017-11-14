@@ -52,7 +52,7 @@ Up to now, I have summarized all previous discussion as follows:
   * 背景：背景：根据去年搜索上线的经验看，搜索的数据比较复杂，每天大约有5万个搜索词，其中大约有20%的无结果页面，针对搜索关键词的优化空间很高，qp的推出就是在这个背景下进行设计；  产品价值：降低无结果页面的数量，提高搜索的精准度，满足用户的心理预期；目标：获取用的输入词，针对搜索无结果或结果不理想的搜索词通过运营词、同义词、纠错词以及分词词库进行优化匹配，并返回符合用户预期的结果；
   * [很重要search query plan 上线记录](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=158974506)
   * [入口](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
-  * [search query planner](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
+  * [search query planner 主页重要](http://wiki.corp.vipshop.com/display/usdivision/search+query+planner)
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
       * query=“综艺人” 返回           {"result":{"returnType":100,"words":[{"score":0,"word":"综"},{"score":2,"word":"艺人"}]},"status":200}
 
