@@ -56,6 +56,6 @@ Up to now, I have summarized all previous discussion as follows:
   * [search query plan 设计说明书](search-query-plan-搜索项目概要设计说明书)
   * search-query-plan 作为搜索的功能模块，提供运营词匹配，分词，同义词匹配，纠错词匹配等功能
   * [search-query-plan分词内部逻辑说明](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=124685213)
-  * [术语定义](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123822472)
+  * [术语定义](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=123822472)，比如什么是 运营词，同义词，纠错词，品牌词识别，产品词识别
 
 
