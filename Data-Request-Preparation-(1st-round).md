@@ -1,3 +1,16 @@
+### 11、15、2017
+
+* [搜索关键词管理后台须知](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=188416846)
+* [前置仓](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=248513190)
+* [库存数据索引移出](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=126530832)
+* [搜索已知问题和解决方案](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=217780898#id-%E6%90%9C%E7%B4%A2%E5%B7%B2%E7%9F%A5%E9%97%AE%E9%A2%98%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88-1.%E5%B7%B2%E5%BC%80%E5%94%AE%E5%93%81%E7%89%8C%EF%BC%8Csuggest%E6%97%A0%E6%8F%90%E7%A4%BA)
+* [query相关改进汇总](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=357307591)
+* [搜索排序设计](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=275090686)
+* [排序相关总结](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=266305658)
+* [Search3.0排序以计算法相关](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985#Search3.0%E6%8E%92%E5%BA%8F%E4%BB%A5%E5%8F%8A%E7%AE%97%E6%B3%95%E7%9B%B8%E5%85%B3-%E8%BF%9B%E5%BA%A6%E8%A1%A8%28%E6%AF%8F%E5%91%A8%E5%9B%9B%E7%A2%B0%E5%A4%B4%E4%BC%9A%29)
+
+
+
 ### 11/14/2017
 看一些关于淘宝京东的资料
 * [关于淘宝搜索引擎的那些隐藏算法](https://zhuanlan.zhihu.com/p/22017465)
