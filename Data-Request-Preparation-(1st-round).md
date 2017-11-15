@@ -1,4 +1,4 @@
-### 11、15、2017
+### 11/15/2017
 
 * [搜索关键词管理后台须知](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=188416846)
 * [前置仓](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=248513190)
