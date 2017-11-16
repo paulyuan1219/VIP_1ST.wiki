@@ -11,6 +11,10 @@
 
 * [信息检索笔记-词典及容错式检索 如何做query correction](http://blog.csdn.net/lsjseu/article/details/12234769)
 * [淘宝Customer behavior analysis](https://www.theseus.fi/bitstream/handle/10024/21841/Hong_%20Xinxing%20_%20Chen_%20Yanlong.pdf?sequence=1)
+* [Taobao Data on Women's Apparel Online Sales of Consumer Behavior Analysis](http://ieeexplore.ieee.org/document/6006441/)
+* [Learning from other buyers: The effect of purchase history records in online marketplaces](http://www.sciencedirect.com/science/article/pii/S0167923612003399)
+* [Research on the Expression and Extraction of WDB's Query Interface Based on Ontology](https://pdfs.semanticscholar.org/9962/f575e9708b7a314918ddf860e0efc91c7c98.pdf)
+* [Examining task relationships in multitasking consumer search sessions: A query log analysis](http://onlinelibrary.wiley.com/doi/10.1002/pra2.2016.14505301102/full)
 
 ### 11/14/2017
 看一些关于淘宝京东的资料
