@@ -9,7 +9,8 @@
 * [排序相关总结](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=266305658)
 * [Search3.0排序以计算法相关](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=305037985#Search3.0%E6%8E%92%E5%BA%8F%E4%BB%A5%E5%8F%8A%E7%AE%97%E6%B3%95%E7%9B%B8%E5%85%B3-%E8%BF%9B%E5%BA%A6%E8%A1%A8%28%E6%AF%8F%E5%91%A8%E5%9B%9B%E7%A2%B0%E5%A4%B4%E4%BC%9A%29)
 
-
+* [信息检索笔记-词典及容错式检索 如何做query correction](http://blog.csdn.net/lsjseu/article/details/12234769)
+* [淘宝Customer behavior analysis](https://www.theseus.fi/bitstream/handle/10024/21841/Hong_%20Xinxing%20_%20Chen_%20Yanlong.pdf?sequence=1)
 
 ### 11/14/2017
 看一些关于淘宝京东的资料
