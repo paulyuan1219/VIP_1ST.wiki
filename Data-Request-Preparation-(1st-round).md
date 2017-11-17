@@ -1,3 +1,76 @@
+### 11/16/2017
+
+* 课程地址：http://v.xue.taobao.com/learn.htm?spm=a1z14.7878439.0.0.SStT0Q&courseId=85369
+
+新手店铺如何定位
+
+核心：货源，行业定位，店铺定位
+
+第一个是1688阿里指数里面，有以下信息
+
+有批发和零售两种指数
+1688.com
+https://alizs.taobao.com/industry
+
+在零售指数中，可以看到很多搜索词，里面有属性
+
+女式毛衣/针织衫有许多热门基础属性
+
+袖长：
+款式
+图案
+风格：韩版 欧美 甜美 休闲 学院
+领型
+
+
+连衣裙的属性如下
+图案: 纯色 印花 条纹 花朵 碎花
+风格：韩版 欧美 复古 民族 文艺
+流行元素：拼接 印花 刺绣 镂空 蕾丝
+
+第二个是淘宝排行榜
+在淘宝首页的更多进入top.taobao.com
+
+第三个是生e经
+
+
+做一个细分的类目，精准人群定位
+找一个有市场容量的行业
+竞争不大的行业
+有个性化风格的店铺
+
+
+
+* [PC端店铺设置技巧](https://v.daxue.taobao.com/detail.htm?spm=a1z14.143737.743907.3.469b7e49YprYY5&courseId=68067)
+  * 每个店铺里面，可以有自己的分类
+  * 
+
+Below are results from Google Scholar with query “query ‘tabao’”
+
+* [Examining task relationships in multitasking consumer search sessions: A query log analysis](http://onlinelibrary.wiley.com/doi/10.1002/pra2.2016.14505301102/full)
+* [淘宝规则](rule.taobao.com)
+* [天猫规则](guize.tmall.com)
+* [淘宝搜索官方社区](https://s.bbs.taobao.com/list.html)
+  * [【搜索学院】淘宝搜索排名——宝贝标题权重得分（干货）](https://s.bbs.taobao.com/detail.html?spm=a210m.7886232.0.0.453fe4d6Wpaggr&postId=2380627)
+* [Recall过低的几个整理](https://s.bbs.taobao.com/detail.html?spm=a210m.7886232.0.0.453fe4d6Wpaggr&postId=2380890)
+* [想知道你店铺被降权、屏蔽、放错类目了吗？看完你就知道了！](https://s.bbs.taobao.com/detail.html?postId=2378681)
+  * 在淘宝搜"笔记本",搜出来的结果全是笔记本电脑，而不是纸质笔记本。就说明淘宝系统认为搜"笔记本",就是为了买电脑，而不是买纸质笔记本，所以把文化用品类目直接降权，所以结果全是电脑！每个关键词，在淘宝搜索里面都对应一个最优类目，如果你的宝贝标题所含关键词对应的最优类目， 和你宝贝实际发布的类目不一样，就算你天天上聚划算，也不可能排到人气排名首页，白白浪费最精准的、免费的、稳定的、优质淘宝搜索流量！
+* []()
+* []()
+* []()
+
+### 淘宝服务中心的搜索相关问题 [网址](https://helpcenter.taobao.com/learn/category?spm=a21pp.8204670.0.0.56762b2b5WYDh2&id=269)
+* 上传主图视频不影响搜索权重
+* 下架的宝贝一般来说短时间内可以搜索到
+* 为什么产品搜页面没有我的商品？
+亲，当您搜索电器，电子类产品时，如果您的商品属于此型号，但未出现在搜索页面，可能是以下几个情况导致的：
+1、发布商品时，选择商品品牌和型号后，系统会推荐默认属性，不建议您修改，保证填写的属性信息等正确并且有效
+2、刚刚发布或者编辑之后，建议您关注48小时，数据更新需要时间哦
+3、建议搜索词要在标题中出现哦
+
+
+
+
 ### 11/15/2017
 
 * [搜索关键词管理后台须知](http://wiki.corp.vipshop.com/pages/viewpage.action?pageId=188416846)
