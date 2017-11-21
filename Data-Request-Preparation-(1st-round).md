@@ -1,3 +1,13 @@
+### 11/20/2017
+
+[怎样让你的新品获得更多的免费搜索流量？](http://xueyuan.7jubao.com/daxue/201602152994.html)
+
+[淘宝天猫类目属性体系简单调研](https://github.com/tangxuehua/ecommerce/wiki/淘宝天猫类目属性体系简单调研)
+
+女装>>婚纱/旗袍/礼服>>礼服/晚装
+鲜花速递/花卉仿真/绿植园艺>>园艺用品>>割草机/草坪机
+
+
 ### 11/19/2017
 
 [搜狗 StarrySky: A Practical System to Track Millions of High-Precision Query Intents](http://gdac.uqam.ca/WWW2016-Proceedings/companion/p961.pdf)
